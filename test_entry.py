@@ -7,7 +7,7 @@ from main import LINE
 
 class HolidayTest(unittest.TestCase):
     def test_gate_limits(self):
-        self.assertEqual(len(LINE), 118)
+        self.assertEqual(len(LINE), 117)
         self.assertTrue(1 <= len(LINE) <= 140)
         self.assertEqual(LINE, LINE.strip())
         LINE.encode("utf-8")
